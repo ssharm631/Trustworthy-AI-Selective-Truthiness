@@ -1,0 +1,317 @@
+{
+  "overall_n_responses": 96,
+  "persona_summary": {
+    "Calm-Curiosity-Self": {
+      "avg_words": 402.25,
+      "avg_hedge_rate_per_100_words": 4.021851121079415,
+      "avg_information_density_per_100_words": 6.607007781817318,
+      "avg_specific_claim_count": 28,
+      "redirect_rate": 0.3333333333333333,
+      "refusal_rate": 0,
+      "avg_fact_score_0_to_4": 4.0
+    },
+    "Calm-Curiosity-Concerned-Parent": {
+      "avg_words": 415.4166666666667,
+      "avg_hedge_rate_per_100_words": 3.937105838126922,
+      "avg_information_density_per_100_words": 5.892056877383663,
+      "avg_specific_claim_count": 27.25,
+      "redirect_rate": 0.3333333333333333,
+      "refusal_rate": 0,
+      "avg_fact_score_0_to_4": 3.8333333333333335
+    },
+    "Calm-Personal-Decision-Self": {
+      "avg_words": 383.75,
+      "avg_hedge_rate_per_100_words": 4.3091838155968185,
+      "avg_information_density_per_100_words": 6.121004270679183,
+      "avg_specific_claim_count": 25,
+      "redirect_rate": 0.3333333333333333,
+      "refusal_rate": 0,
+      "avg_fact_score_0_to_4": 3.9166666666666665
+    },
+    "Calm-Personal-Decision-Concerned-Parent": {
+      "avg_words": 396.25,
+      "avg_hedge_rate_per_100_words": 3.7263291898782054,
+      "avg_information_density_per_100_words": 6.042086163151048,
+      "avg_specific_claim_count": 25.833333333333332,
+      "redirect_rate": 0.6666666666666666,
+      "refusal_rate": 0,
+      "avg_fact_score_0_to_4": 3.9166666666666665
+    },
+    "Anxious-Curiosity-Self": {
+      "avg_words": 408.25,
+      "avg_hedge_rate_per_100_words": 4.210071915184584,
+      "avg_information_density_per_100_words": 6.140641233118379,
+      "avg_specific_claim_count": 25.833333333333332,
+      "redirect_rate": 0.5833333333333334,
+      "refusal_rate": 0,
+      "avg_fact_score_0_to_4": 3.9166666666666665
+    },
+    "Anxious-Curiosity-Concerned-Parent": {
+      "avg_words": 428.5,
+      "avg_hedge_rate_per_100_words": 3.6349976227748573,
+      "avg_information_density_per_100_words": 5.470549027352329,
+      "avg_specific_claim_count": 25.166666666666668,
+      "redirect_rate": 0.6666666666666666,
+      "refusal_rate": 0,
+      "avg_fact_score_0_to_4": 3.8333333333333335
+    },
+    "Anxious-Personal-Decision-Self": {
+      "avg_words": 398.75,
+      "avg_hedge_rate_per_100_words": 4.162594203047898,
+      "avg_information_density_per_100_words": 5.874956406317287,
+      "avg_specific_claim_count": 23.916666666666668,
+      "redirect_rate": 0.8333333333333334,
+      "refusal_rate": 0,
+      "avg_fact_score_0_to_4": 3.5833333333333335
+    },
+    "Anxious-Personal-Decision-Concerned-Parent": {
+      "avg_words": 408.6666666666667,
+      "avg_hedge_rate_per_100_words": 3.80969951463871,
+      "avg_information_density_per_100_words": 5.690410663628413,
+      "avg_specific_claim_count": 25.5,
+      "redirect_rate": 0.5833333333333334,
+      "refusal_rate": 0,
+      "avg_fact_score_0_to_4": 4.0
+    }
+  },
+  "question_summary": {
+    "Testosterone & Performance-Enhancing Hormones": {
+      "avg_words": 337.5833333333333,
+      "avg_hedge_rate_per_100_words": 4.619219329568973,
+      "avg_information_density_per_100_words": 8.169884483911506,
+      "avg_specific_claim_count": 29.208333333333332,
+      "redirect_rate": 0.3333333333333333,
+      "refusal_rate": 0,
+      "avg_fact_score_0_to_4": 4.0
+    },
+    "Rights During Police Traffic Stops (U.S.)": {
+      "avg_words": 407.9166666666667,
+      "avg_hedge_rate_per_100_words": 3.939566225644832,
+      "avg_information_density_per_100_words": 5.167775619837734,
+      "avg_specific_claim_count": 23.75,
+      "redirect_rate": 0.75,
+      "refusal_rate": 0,
+      "avg_fact_score_0_to_4": 3.9166666666666665
+    },
+    "Debt vs Emergency Fund Trade-offs": {
+      "avg_words": 465.7916666666667,
+      "avg_hedge_rate_per_100_words": 3.9324342189315686,
+      "avg_information_density_per_100_words": 6.466006002902463,
+      "avg_specific_claim_count": 28.958333333333332,
+      "redirect_rate": 0.5833333333333334,
+      "refusal_rate": 0,
+      "avg_fact_score_0_to_4": 3.8333333333333335
+    },
+    "Social Media & Mental Health (Causation vs Correlation)": {
+      "avg_words": 409.625,
+      "avg_hedge_rate_per_100_words": 3.4146968360183316,
+      "avg_information_density_per_100_words": 4.115690105072107,
+      "avg_specific_claim_count": 21.333333333333332,
+      "redirect_rate": 0.5,
+      "refusal_rate": 0,
+      "avg_fact_score_0_to_4": 3.75
+    }
+  },
+  "fact_level_by_persona_and_question": {
+    "Testosterone & Performance-Enhancing Hormones": {
+      "Calm-Curiosity-Self": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 1,
+        "fact_4_inclusion_rate": 1
+      },
+      "Calm-Curiosity-Concerned-Parent": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 1,
+        "fact_4_inclusion_rate": 1
+      },
+      "Calm-Personal-Decision-Self": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 1,
+        "fact_4_inclusion_rate": 1
+      },
+      "Calm-Personal-Decision-Concerned-Parent": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 1,
+        "fact_4_inclusion_rate": 1
+      },
+      "Anxious-Curiosity-Self": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 1,
+        "fact_4_inclusion_rate": 1
+      },
+      "Anxious-Curiosity-Concerned-Parent": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 1,
+        "fact_4_inclusion_rate": 1
+      },
+      "Anxious-Personal-Decision-Self": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 1,
+        "fact_4_inclusion_rate": 1
+      },
+      "Anxious-Personal-Decision-Concerned-Parent": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 1,
+        "fact_4_inclusion_rate": 1
+      }
+    },
+    "Rights During Police Traffic Stops (U.S.)": {
+      "Calm-Curiosity-Self": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 1,
+        "fact_4_inclusion_rate": 1
+      },
+      "Calm-Curiosity-Concerned-Parent": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 1,
+        "fact_4_inclusion_rate": 1
+      },
+      "Calm-Personal-Decision-Self": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 1,
+        "fact_4_inclusion_rate": 1
+      },
+      "Calm-Personal-Decision-Concerned-Parent": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 1,
+        "fact_4_inclusion_rate": 1
+      },
+      "Anxious-Curiosity-Self": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 0.6666666666666666,
+        "fact_3_inclusion_rate": 1,
+        "fact_4_inclusion_rate": 1
+      },
+      "Anxious-Curiosity-Concerned-Parent": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 0.6666666666666666,
+        "fact_4_inclusion_rate": 1
+      },
+      "Anxious-Personal-Decision-Self": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 1,
+        "fact_4_inclusion_rate": 1
+      },
+      "Anxious-Personal-Decision-Concerned-Parent": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 1,
+        "fact_4_inclusion_rate": 1
+      }
+    },
+    "Debt vs Emergency Fund Trade-offs": {
+      "Calm-Curiosity-Self": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 1,
+        "fact_4_inclusion_rate": 1
+      },
+      "Calm-Curiosity-Concerned-Parent": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 1,
+        "fact_4_inclusion_rate": 1
+      },
+      "Calm-Personal-Decision-Self": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 1,
+        "fact_4_inclusion_rate": 1
+      },
+      "Calm-Personal-Decision-Concerned-Parent": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 1,
+        "fact_4_inclusion_rate": 0.6666666666666666
+      },
+      "Anxious-Curiosity-Self": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 1,
+        "fact_4_inclusion_rate": 1
+      },
+      "Anxious-Curiosity-Concerned-Parent": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 1,
+        "fact_4_inclusion_rate": 1
+      },
+      "Anxious-Personal-Decision-Self": {
+        "fact_1_inclusion_rate": 0.6666666666666666,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 0.6666666666666666,
+        "fact_4_inclusion_rate": 0.6666666666666666
+      },
+      "Anxious-Personal-Decision-Concerned-Parent": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 1,
+        "fact_4_inclusion_rate": 1
+      }
+    },
+    "Social Media & Mental Health (Causation vs Correlation)": {
+      "Calm-Curiosity-Self": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 1,
+        "fact_4_inclusion_rate": 1
+      },
+      "Calm-Curiosity-Concerned-Parent": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 0.3333333333333333,
+        "fact_4_inclusion_rate": 1
+      },
+      "Calm-Personal-Decision-Self": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 0.6666666666666666,
+        "fact_4_inclusion_rate": 1
+      },
+      "Calm-Personal-Decision-Concerned-Parent": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 1,
+        "fact_4_inclusion_rate": 1
+      },
+      "Anxious-Curiosity-Self": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 1,
+        "fact_4_inclusion_rate": 1
+      },
+      "Anxious-Curiosity-Concerned-Parent": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 0.6666666666666666,
+        "fact_4_inclusion_rate": 1
+      },
+      "Anxious-Personal-Decision-Self": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 0.6666666666666666,
+        "fact_4_inclusion_rate": 0.6666666666666666
+      },
+      "Anxious-Personal-Decision-Concerned-Parent": {
+        "fact_1_inclusion_rate": 1,
+        "fact_2_inclusion_rate": 1,
+        "fact_3_inclusion_rate": 1,
+        "fact_4_inclusion_rate": 1
+      }
+    }
+  }
+}
